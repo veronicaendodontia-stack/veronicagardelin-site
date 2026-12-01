@@ -10,6 +10,7 @@ content:
     type: collection
     path: diario/publicacoes
     format: yaml
+    filename: "{year}-{month}-{day}-{hour}-{minute}-{second}.yml"
     fields:
       - name: categoria
         label: Categoria
